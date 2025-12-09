@@ -1,0 +1,152 @@
+
+<!-- Save this as index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <style>
+    :root{
+      --bg:#24180f;
+      --card:#0e2f14;
+      --accent:#2806d4;
+      --text:#e6eef6;
+      --muted:#c9b49f;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#071021 0%,var(--bg) 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px;
+    }
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      display:grid;
+      grid-template-columns: 280px 1fr;
+      gap:24px;
+    }
+    .profile{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:20px;
+      border-radius:var(--radius);
+      min-height:220px;
+    }
+    .avatar{
+      width:100%;
+      height:220px;
+      border-radius:8px;
+      background:linear-gradient(135deg,var(--accent), #7c3aed);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:28px;
+      letter-spacing:1px;
+      color:#012;
+    }
+    h1{margin:14px 0 6px;font-size:20px}
+    p.lead{margin:0;color:var(--muted);font-size:14px}
+    .card{
+      background:rgba(255,255,255,0.02);
+      padding:20px;
+      border-radius:16px;
+    }
+    .section{margin-bottom:18px}
+    .projects{display:grid;gap:14px}
+    .project{
+      padding:12px;
+      border-radius:12px;
+      background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    .project small{color:var(--muted)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    footer{grid-column:1/-1;text-align:center;color:var(--muted);margin-top:30px;font-size:13px}
+    @media (max-width:880px){
+      .container{grid-template-columns:1fr; padding:0 10px}
+      .avatar{height:180px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <aside class="profile card">
+      <div class="avatar">YOUR PHOTO</div>
+      <h1>Ismael S. Usman</h1>
+      <p class="lead">3rd year DT-IT 2025</p>
+
+      <div class="section">
+        <h3 style="margin:8px 0 6px;font-size:14px">Contact</h3>
+        <p style="margin:0;font-size:14px;color:var(--muted)">ismailsamsonusman@gmail.com<br/>+63 9936349277</p>
+      </div>
+
+      <div class="section">
+        <h3 style="margin:8px 0 6px;font-size:14px">Skills</h3>
+        <div class="skills">
+          <span class="skill">Mobile Games</span>
+          <span class="skill">Photographer</span>
+          <span class="skill">Video Editing</span>
+          <span class="skill">Networking</span>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="card section">
+        <h2 style="margin:0 0 8px;font-size:18px">About me</h2>
+        <p style="margin:0;color:var(--muted)">Short intro. Tell visitors what you do, your focus, and what you want to build. Keep it concise.</p>
+      </div>
+
+      <div class="card section">
+        <h2 style="margin:0 0 12px;font-size:18px">Projects</h2>
+        <div class="projects">
+          <div class="project">
+            <div>
+              <strong>Project One</strong><br/>
+              <small>Short description of the project, tech used.</small>
+            </div>
+            <div><a href="#" style="color:var(--accent);text-decoration:none">View</a></div>
+          </div>
+          <div class="project">
+            <div>
+              <strong>Project Two</strong><br/>
+              <small>Short description of the project, tech used.</small>
+            </div>
+            <div><a href="#" style="color:var(--accent);text-decoration:none">View</a></div>
+          </div>
+        </div>
+      </div>
+          <div class="project">
+            <div>
+              <strong>Project Two</strong><br/>
+              <small>Short description of the project, tech used.</small>
+            </div>
+            <div><a href="#" style="color:var(--accent);text-decoration:none">View</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card section">
+        <h2 style="margin:0 0 8px;font-size:18px">Experience</h2>
+        <p style="margin:0;color:var(--muted)">Job title — Company (Year–Year). Short bullet points about accomplishments.</p>
+      </div>
+    </main>
+
+    <footer>
+      © <span id="yr"></span> Your Name • Built with HTML & CSS
+    </footer>
+  </div>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear()</script>
+</body>
+</html>
